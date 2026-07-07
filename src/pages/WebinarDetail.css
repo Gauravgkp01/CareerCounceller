@@ -1,0 +1,339 @@
+.webinar-detail-page {
+  padding-top: 80px;
+}
+
+.webinar-detail-hero {
+  height: 260px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-8);
+  margin-bottom: var(--space-8);
+  color: white;
+}
+
+.webinar-detail-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.7) 100%);
+  z-index: 1;
+}
+
+.webinar-detail-hero__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  width: 100%;
+}
+
+.category-badge {
+  background: var(--primary-500);
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: var(--radius-full);
+}
+
+.webinar-title {
+  font-size: 2.25rem;
+  font-weight: 900;
+  line-height: 1.2;
+  color: white;
+}
+
+.webinar-subtitle {
+  font-size: 1.05rem;
+  color: var(--slate-300);
+}
+
+.webinar-detail-hero__stats {
+  display: flex;
+  gap: var(--space-6);
+  font-size: 0.85rem;
+  margin-top: var(--space-2);
+  color: var(--slate-200);
+}
+
+.webinar-detail-hero__stats .stat {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Layout */
+.webinar-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: var(--space-8);
+  align-items: flex-start;
+}
+
+.webinar-layout__main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.webinar-section {
+  padding: var(--space-6);
+  border: 1px solid var(--slate-200);
+  background: white;
+}
+
+.webinar-section__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--slate-900);
+  margin-bottom: var(--space-3);
+}
+
+.webinar-section__text {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--slate-700);
+}
+
+/* Lists */
+.topics-list, .audience-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.topic-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: 0.95rem;
+  color: var(--slate-700);
+}
+
+.topic-icon {
+  color: var(--success);
+}
+
+.audience-item {
+  font-size: 0.95rem;
+  color: var(--slate-700);
+}
+
+/* Chat Panel */
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+  height: 380px;
+}
+
+.chat-panel__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--slate-200);
+  margin-bottom: var(--space-3);
+}
+
+.chat-panel__header h4 {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.live-indicator {
+  margin-left: auto;
+  color: var(--error);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.chat-panel__messages {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: var(--space-2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.chat-message {
+  font-size: 0.85rem;
+  background: var(--slate-50);
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--slate-100);
+}
+
+.chat-message__user {
+  color: var(--slate-800);
+}
+
+.chat-message__time {
+  font-size: 0.75rem;
+  color: var(--slate-400);
+  margin-left: var(--space-2);
+}
+
+.chat-message__text {
+  color: var(--slate-600);
+  margin-top: 2px;
+}
+
+.chat-panel__input-area {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.chat-input {
+  flex: 1;
+  font-size: 0.9rem;
+}
+
+.chat-send-btn {
+  width: 44px !important;
+  height: 44px !important;
+}
+
+/* QA Panel */
+.questions-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.question-card {
+  padding: var(--space-4);
+  border: 1px solid var(--slate-200);
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.question-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--slate-800);
+}
+
+.question-upvote-btn {
+  padding: 6px 12px !important;
+  color: var(--slate-500) !important;
+  border: 1px solid var(--slate-200) !important;
+  border-radius: var(--radius-md) !important;
+  background: white !important;
+}
+
+.question-upvote-btn:hover {
+  background: var(--primary-50) !important;
+  color: var(--primary-600) !important;
+  border-color: var(--primary-300) !important;
+}
+
+/* Action card */
+.webinar-action-card {
+  padding: var(--space-6);
+  border: 1px solid var(--slate-200);
+  background: white;
+  position: sticky;
+  top: 100px;
+}
+
+.status-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 10px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.status-banner--registered {
+  background: var(--success-light);
+  color: #065f46;
+}
+
+.status-banner--open {
+  background: var(--primary-50);
+  color: var(--primary-700);
+}
+
+.webinar-action-card__details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: var(--space-4) 0;
+}
+
+.webinar-action-card__details .detail-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+}
+
+.webinar-action-card__details .detail-row .label {
+  color: var(--slate-500);
+}
+
+.webinar-action-card__details .detail-row .val {
+  color: var(--slate-800);
+  font-weight: 600;
+}
+
+/* Host Card */
+.webinar-host-card {
+  padding: var(--space-5);
+  border: 1px solid var(--slate-200);
+  background: white;
+}
+
+.webinar-host-card .title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--slate-900);
+  margin-bottom: var(--space-3);
+}
+
+.webinar-host-card .profile-row {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+.webinar-host-card .profile-row h5 {
+  font-size: 0.9rem;
+}
+
+.webinar-host-card .profile-row p {
+  font-size: 0.75rem;
+  color: var(--slate-500);
+}
+
+.bio-summary {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--slate-500);
+  margin-top: var(--space-3);
+}
+
+/* Media Queries */
+@media (max-width: 900px) {
+  .webinar-layout {
+    grid-template-columns: 1fr;
+  }
+  .webinar-layout__sidebar {
+    display: none;
+  }
+  .webinar-detail-hero {
+    height: auto;
+    padding: var(--space-6);
+  }
+  .webinar-title {
+    font-size: 1.75rem;
+  }
+}

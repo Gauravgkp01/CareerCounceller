@@ -1,0 +1,157 @@
+.consultant-dashboard-page {
+  padding-top: 80px;
+}
+
+.weekly-calendar-grid {
+  display: grid;
+  grid-template-columns: 80px repeat(5, 1fr);
+  gap: 1px;
+  background: var(--slate-200);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.weekly-calendar-grid .header-cell {
+  background: var(--slate-100);
+  padding: 12px;
+  font-weight: 700;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.calendar-hour-col, .calendar-day-col {
+  display: flex;
+  flex-direction: column;
+  background: white;
+}
+
+.hour-cell, .slot-cell {
+  height: 60px;
+  border-bottom: 1px solid var(--slate-100);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.hour-cell {
+  font-weight: 600;
+  color: var(--slate-500);
+  background: var(--slate-50);
+}
+
+.slot-cell.available {
+  color: var(--success);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.slot-cell.available:hover {
+  background: var(--success-light);
+}
+
+.slot-cell.booked {
+  background: var(--primary-50);
+  color: var(--primary-800);
+  border-radius: var(--radius);
+  font-weight: 700;
+  border: 1.5px solid var(--primary-200);
+}
+
+.slot-cell.booked .time {
+  font-size: 0.7rem;
+  color: var(--primary-600);
+  font-weight: 500;
+}
+
+.slot-cell.lunch {
+  background: var(--slate-50);
+  color: var(--slate-400);
+  font-style: italic;
+}
+
+.slot-cell.blockout {
+  background: var(--error-light);
+  color: var(--error);
+  font-weight: 600;
+}
+
+/* Bookings Request Table */
+.bookings-table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.bookings-table th, .bookings-table td {
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--slate-200);
+  font-size: 0.9rem;
+}
+
+.bookings-table th {
+  font-weight: 700;
+  color: var(--slate-800);
+  background: var(--slate-50);
+}
+
+/* Earnings Chart */
+.earnings-summary-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--slate-50);
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--slate-200);
+}
+
+.earnings-summary-box .label {
+  font-size: 0.85rem;
+  color: var(--slate-500);
+  display: block;
+}
+
+.chart-bar {
+  width: 24px;
+  background: var(--primary-500);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.chart-bar:hover {
+  background: var(--primary-600);
+  transform: scaleY(1.05);
+}
+
+.tx-row {
+  border-bottom: 1px solid var(--slate-100);
+}
+
+.tx-row:last-child {
+  border-bottom: none;
+}
+
+/* Webinar Dashboard Items */
+.webinar-dashboard-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-4);
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+}
+
+.align-self-start {
+  align-self: flex-start;
+}

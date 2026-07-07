@@ -1,0 +1,6 @@
+/* Custom layout wrapper styles if needed */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

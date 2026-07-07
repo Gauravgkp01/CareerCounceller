@@ -1,0 +1,122 @@
+export const testimonials = [
+  {
+    id: 1,
+    name: "Arjun Kapoor",
+    initials: "AK",
+    color: "#6366f1",
+    class: "Class 12 → IIT Delhi",
+    text: "CareerVerse connected me with Dr. Priya Sharma who completely transformed my JEE preparation. Her personalized strategy helped me jump from 85th percentile to 99.5th percentile. I'm now pursuing Computer Science at IIT Delhi — a dream I once thought impossible!",
+    consultant: "Dr. Priya Sharma",
+    rating: 5,
+    year: 2024,
+    outcome: "AIR 342 in JEE Advanced"
+  },
+  {
+    id: 2,
+    name: "Sneha Reddy",
+    initials: "SR",
+    color: "#10b981",
+    class: "Graduate → Stanford University",
+    text: "Aisha Patel from CareerVerse guided me through every step of my US university application. From selecting the right programs to crafting a compelling SOP, her expertise was invaluable. I received a full scholarship to Stanford!",
+    consultant: "Aisha Patel",
+    rating: 5,
+    year: 2024,
+    outcome: "Full scholarship to Stanford"
+  },
+  {
+    id: 3,
+    name: "Rahul Verma",
+    initials: "RV",
+    color: "#f59e0b",
+    class: "Class 10 → Right Stream Choice",
+    text: "I was under immense pressure to choose Science, but Dr. Amit Verma's psychometric assessment revealed my true strengths in business and communication. I chose Commerce, and today I'm a top-performing CA student. Best decision of my life!",
+    consultant: "Dr. Amit Verma",
+    rating: 5,
+    year: 2023,
+    outcome: "CA Foundation cleared with distinction"
+  },
+  {
+    id: 4,
+    name: "Prachi Shah",
+    initials: "PS",
+    color: "#ec4899",
+    class: "Class 12 → NID Ahmedabad",
+    text: "Neha Krishnan at CareerVerse helped me build a portfolio that stood out among thousands of applicants. Her understanding of the design entrance process is unmatched. I got into NID Ahmedabad — my dream college!",
+    consultant: "Neha Krishnan",
+    rating: 5,
+    year: 2024,
+    outcome: "Selected at NID Ahmedabad"
+  },
+  {
+    id: 5,
+    name: "Mohammed Irfan",
+    initials: "MI",
+    color: "#3b82f6",
+    class: "Graduate → Google Software Engineer",
+    text: "Coming from a Tier-2 college, I never thought I could work at Google. Karthik Nair's structured interview prep program on CareerVerse changed everything. His mock interviews were tougher than the real ones! Now I'm a Software Engineer at Google.",
+    consultant: "Karthik Nair",
+    rating: 5,
+    year: 2024,
+    outcome: "SDE at Google Bangalore"
+  },
+  {
+    id: 6,
+    name: "Kavitha Nair",
+    initials: "KN",
+    color: "#8b5cf6",
+    class: "Class 12 → AIIMS Delhi",
+    text: "Dr. Rajesh Menon's NEET strategy was a game-changer. His Biology techniques and exam psychology guidance helped me score 698 in NEET. I'm now studying at AIIMS Delhi, and I owe it all to the mentorship I received through CareerVerse.",
+    consultant: "Rajesh Menon",
+    rating: 5,
+    year: 2024,
+    outcome: "NEET Score: 698/720"
+  },
+  {
+    id: 7,
+    name: "Deepak Joshi",
+    initials: "DJ",
+    color: "#0ea5e9",
+    class: "Graduate → IAS Officer",
+    text: "After two failed UPSC attempts, I was about to give up. Sanjay Iyer sir on CareerVerse restructured my entire preparation approach. His answer writing sessions and interview preparation were exceptional. Cleared CSE with AIR 67!",
+    consultant: "Sanjay Iyer",
+    rating: 5,
+    year: 2024,
+    outcome: "UPSC CSE AIR 67"
+  },
+  {
+    id: 8,
+    name: "Zara Imam",
+    initials: "ZI",
+    color: "#a855f7",
+    class: "Graduate → Startup Founder",
+    text: "Fatima Sheikh didn't just guide me on career choices — she helped me think like an entrepreneur. Through CareerVerse, her mentorship helped me turn my college project into a funded startup. We raised ₹2 Crore in our seed round!",
+    consultant: "Fatima Sheikh",
+    rating: 5,
+    year: 2024,
+    outcome: "Founded startup, raised ₹2Cr"
+  },
+  {
+    id: 9,
+    name: "Ananya Gupta",
+    initials: "AG",
+    color: "#14b8a6",
+    class: "Class 12 → Psychology at TISS",
+    text: "My family didn't understand why I wanted to study Psychology. Meghna Roy from CareerVerse had a session with my parents that changed everything. She explained the career scope with data and real examples. Now I'm at TISS with a scholarship!",
+    consultant: "Meghna Roy",
+    rating: 5,
+    year: 2024,
+    outcome: "Full scholarship at TISS"
+  },
+  {
+    id: 10,
+    name: "Vikas Kumar",
+    initials: "VK",
+    color: "#06b6d4",
+    class: "Graduate → Sports Management at IPL",
+    text: "As a cricketer worried about life after sports, Arjun Bhatt opened my eyes to the massive world of sports management. Through his network and guidance on CareerVerse, I landed a role at an IPL franchise!",
+    consultant: "Arjun Bhatt",
+    rating: 5,
+    year: 2024,
+    outcome: "Sports Management at IPL franchise"
+  }
+];
